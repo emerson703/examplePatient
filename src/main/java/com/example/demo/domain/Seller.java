@@ -27,7 +27,7 @@ public class Seller {
     public void showInfo() {
         System.out.println("Seller: " + this.name + " | Store: " + this.store);
         if (this.product != null) {
-            System.out.println("Product: " + this.product.getName() + " | Price: " + this.product.getPrice());
+            System.out.println("Product: " + this.product.getName() + " Price: " + this.product.getPrice());
         } else {
             System.out.println("No product assigned.");
         }

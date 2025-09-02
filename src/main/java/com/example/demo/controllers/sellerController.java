@@ -9,13 +9,14 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 @RequestMapping("/v1")
-public class SellerController {
+public class sellerController {
 
     @Autowired
     private Seller seller;
 
     @GetMapping("/say")
     public String getSeller() {
-        return seller.showInfo3();
+        seller.showInfo();
+        return "Informacion";
     }
 }
